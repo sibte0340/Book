@@ -1,10 +1,10 @@
 import requests
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
-MODEL = "llama3"   # or mistral
+MODEL = "llama3"
 
 
-def generate_text(prompt: str) -> str:
+def ask_llm(prompt: str):
     response = requests.post(
         OLLAMA_URL,
         json={
@@ -14,5 +14,4 @@ def generate_text(prompt: str) -> str:
         }
     )
 
-    result = response.json()
-    return result["response"]
+    return response.json()["response"]

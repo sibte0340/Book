@@ -1,0 +1,37 @@
+{
+    "713c9767-339c-4f01-9fc5-10d276f104f4": {
+        "title": "AI in Healthcare",
+        "notes": "Focus on hospitals, diagnosis, and real-world use cases",
+        "outline": [],
+        "chapter_index": 0,
+        "chapters": [],
+        "chapter_summaries": [],
+        "status": "created"
+    },
+    "1f9bac87": {
+        "title": "AI in Healthcare",
+        "notes": "Focus on hospitals, diagnosis, and real-world use cases",
+        "outline": [
+            "Here is the structured chapter outline for \"AI in Healthcare\" in JSON format:",
+            "",
+            "```",
+            "[",
+            "  {\"title\": \"Introduction to AI in Healthcare\"},",
+            "  {\"title\": \"The Current State of Healthcare: Challenges and Opportunities\"},",
+            "  {\"title\": \"How AI Can Improve Diagnosis in Hospitals\"},",
+            "  {\"title\": \"Case Study: AI-Powered Diagnostics at [Name] Hospital\"},",
+            "  {\"title\": \"Real-World Use Cases: AI Applications in Radiology\"},",
+            "  {\"title\": \"AI-Assisted Clinical Decision Making: Reducing Errors and Improving Outcomes\"},",
+            "  {\"title\": \"The Role of Natural Language Processing (NLP) in Healthcare\"},",
+            "  {\"title\": \"AI-Powered Patient Engagement: Enhancing Care Coordination and Experience\"},",
+            "  {\"title\": \"Ethical Considerations and Regulatory Frameworks for AI in Healthcare\"},",
+            "  {\"title\": \"Challenges and Future Directions: Overcoming Hurdles to Widespread Adoption\"}",
+            "]",
+            "```",
+            "",
+            "Let me know if you'd like me to expand on this outline or make any changes!"
+        ],
+        "chapters": [],
+        "chapter_index": 0
+    }
+}
